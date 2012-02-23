@@ -1,1 +1,1 @@
-Welcome to the node-restify wiki!
+[0.5 -> 1.0 Migration Guide](https://github.com/mcavage/node-restify/wiki/0.5----1.0-Migration-Tips)
